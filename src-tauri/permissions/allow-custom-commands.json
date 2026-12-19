@@ -67,7 +67,12 @@
           "lib_fetch_manga_info",
           "lib_download_chapters",
           "import_local_comic",
-          "save_comic_page_image"
+          "save_comic_page_image",
+          "app_get_version",
+          "app_check_github_update",
+          "app_download_and_install_update",
+          "app_open_external_url",
+          "app_relaunch"
         ],
         "deny": []
       }

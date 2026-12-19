@@ -1,7 +1,10 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import fs from 'fs';
 import path from 'path';
 import {defineConfig, loadEnv} from 'vite';
+
+const pkgJson = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'package.json'), 'utf8'));
 
 export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', '');
@@ -15,6 +18,8 @@ export default defineConfig(({mode}) => {
     plugins,
     define: {
       'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
+      '__APP_VERSION__': JSON.stringify(pkgJson.version || '1.2.0'),
+      '__DEFAULT_GITHUB_REPO__': JSON.stringify(env.VITE_GITHUB_REPO || 'svatowl-tech/ASIO-AnimeDubStudio'),
     },
     resolve: {
       alias: {

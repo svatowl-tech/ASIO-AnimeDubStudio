@@ -128,9 +128,8 @@ jobs:
         uses: tauri-apps/tauri-action@v0
         env:
           DUBSTUDIO_EMBED_FFMPEG: "1"
+          VITE_GITHUB_REPO: ${{ github.repository }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
-          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         with:
           tauriScript: npm run tauri
           tagName: ${{ needs.prepare-release.outputs.tag_name }}
@@ -147,6 +146,7 @@ jobs:
               - `_portable.exe` (Portable версия — запуск одним файлом без установки)
             - **macOS**: `.dmg` и `.app` (Universal Binary for Apple Silicon M1-M4 & Intel)
             - **Linux**: `.AppImage` и `.deb`
+            - `SHA256SUMS.txt` — контрольные суммы для встроенного автообновления
 
             ---
             *Автоматически собрано с помощью GitHub Actions.*
@@ -194,3 +194,30 @@ jobs:
             echo "::error::Could not find compiled Windows binary to publish portable edition."
             exit 1
           fi
+
+  publish-checksums:
+    needs: [prepare-release, build-and-release]
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    steps:
+      - name: Generate and upload SHA256SUMS.txt
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TAG_NAME: ${{ needs.prepare-release.outputs.tag_name }}
+        run: |
+          mkdir -p release-assets
+          gh release download "$TAG_NAME" --dir release-assets --skip-existing --pattern "*"
+          rm -f release-assets/SHA256SUMS.txt release-assets/sha256sums.txt
+          cd release-assets
+          if ls * >/dev/null 2>&1; then
+            sha256sum * > ../SHA256SUMS.txt
+            cd ..
+            gh release upload "$TAG_NAME" SHA256SUMS.txt --clobber
+            echo "Uploaded SHA256SUMS.txt:"
+            cat SHA256SUMS.txt
+          else
+            echo "No release assets found for checksum generation."
+          fi
+

@@ -3354,6 +3354,7 @@ export default function App() {
         handleExportAllStemsZip={handleExportAllStemsZip}
         setIsExporting={setIsExporting}
         setExportOperation={setExportOperation}
+        isRecording={isRecording}
       />
 
       {/* Main Content */}

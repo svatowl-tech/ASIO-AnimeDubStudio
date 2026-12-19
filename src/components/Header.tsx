@@ -26,6 +26,7 @@ import { Tooltip } from './Tooltip';
 import { ImportModal } from './ImportModal';
 import HistoryControls from './HistoryControls';
 import { useUIState } from '../contexts/UIContext';
+import { UpdateHeaderControl } from './updater/UpdateHeaderControl';
 
 interface HeaderProps {
   project: any;
@@ -66,6 +67,7 @@ interface HeaderProps {
   onOpenDocumentModal?: () => void;
   onOpenComicModal?: () => void;
   onUpdateDubberNick?: (nick: string) => void;
+  isRecording?: boolean;
 }
 
 const HotkeyHints = ({ onClose, keyMap }: { onClose: () => void, keyMap: any }) => {
@@ -169,7 +171,8 @@ const Header: React.FC<HeaderProps> = ({
   onOpenCastingModal,
   onOpenDocumentModal,
   onOpenComicModal,
-  onUpdateDubberNick
+  onUpdateDubberNick,
+  isRecording
 }) => {
   const { toggleSettings } = useUIState();
   const [showHotkeys, setShowHotkeys] = useState(false);
@@ -567,6 +570,7 @@ const Header: React.FC<HeaderProps> = ({
 
           <div className="h-6 w-px bg-white/10 mx-2" />
 
+          <UpdateHeaderControl isRecording={isRecording} />
           <button 
             onClick={() => setShowHotkeys(true)}
             className="p-2 hover:bg-white/5 rounded-lg transition-colors text-zinc-400 hover:text-white"

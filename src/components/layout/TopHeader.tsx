@@ -34,6 +34,7 @@ interface TopHeaderProps {
   onOpenDocumentModal?: () => void;
   onOpenComicModal?: () => void;
   onUpdateDubberNick?: (nick: string) => void;
+  isRecording?: boolean;
 }
 
 export const TopHeader: React.FC<TopHeaderProps> = (props) => {
@@ -149,6 +150,7 @@ export const TopHeader: React.FC<TopHeaderProps> = (props) => {
       onOpenDocumentModal={props.onOpenDocumentModal}
       onOpenComicModal={props.onOpenComicModal}
       onUpdateDubberNick={props.onUpdateDubberNick}
+      isRecording={props.isRecording}
     />
   );
 };

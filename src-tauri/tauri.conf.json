@@ -62,13 +62,5 @@
        "infoPlist": "Info.plist"
     }
   },
-  "plugins": {
-    "updater": {
-      "active": false,
-      "endpoints": [
-        "https://api.dubstudio.pro/update/{{target}}/{{current_version}}"
-      ],
-      "pubkey": "dW51c2VkcHVia2V5ZHVtbXlmb3Jub3c="
-    }
-  }
+  "plugins": {}
 }
