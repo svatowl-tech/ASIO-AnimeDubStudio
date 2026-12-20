@@ -67,7 +67,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - platform: 'windows-latest'
+          - platform: 'windows-2022'
             args: ''
           - platform: 'macos-latest'
             args: '--target universal-apple-darwin'
@@ -125,20 +125,21 @@ jobs:
         run: node scripts/sync-version.js
 
       - name: Configure ASIO SDK root include path (Windows)
-        if: matrix.platform == 'windows-latest'
+        if: runner.os == 'Windows'
         shell: pwsh
         run: |
           $sdkRoot = (Join-Path ([System.IO.Path]::GetTempPath()) "asio_sdk").TrimEnd('\', '/')
           $sdkRootPosix = $sdkRoot -replace '\\', '/'
           $includeFlag = if ($sdkRootPosix -match '\s') { "-I`"$sdkRootPosix`"" } else { "-I$sdkRootPosix" }
           $cxxFlags = (@($env:CXXFLAGS, $includeFlag) | Where-Object { $_ -and $_.Trim().Length -gt 0 }) -join ' '
-          $bindgenArgs = (@($env:BINDGEN_EXTRA_CLANG_ARGS, $includeFlag) | Where-Object { $_ -and $_.Trim().Length -gt 0 }) -join ' '
+          $bindgenArgs = (@($env:BINDGEN_EXTRA_CLANG_ARGS, $includeFlag, "-D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH") | Where-Object { $_ -and $_.Trim().Length -gt 0 }) -join ' '
           "CXXFLAGS=$cxxFlags" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           "BINDGEN_EXTRA_CLANG_ARGS=$bindgenArgs" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           if ($env:INCLUDE -and $env:INCLUDE.Trim().Length -gt 0) {
             "INCLUDE=$($env:INCLUDE);$sdkRoot" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           }
           Write-Host "Configured ASIO SDK root include path: $sdkRoot"
+          Write-Host "BINDGEN_EXTRA_CLANG_ARGS=$bindgenArgs"
 
       - name: Build Desktop Application & Create GitHub Release
         uses: tauri-apps/tauri-action@v0
@@ -171,7 +172,7 @@ jobs:
           args: ${{ matrix.args }}
 
       - name: Package and Upload Windows Portable Binary
-        if: matrix.platform == 'windows-latest'
+        if: runner.os == 'Windows'
         shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
