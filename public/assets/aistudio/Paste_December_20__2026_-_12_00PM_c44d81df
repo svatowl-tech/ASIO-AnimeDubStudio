@@ -1,0 +1,570 @@
+build-and-release (windows-latest)
+failed 9 hours ago in 7m 55s
+Search logs
+2s
+6s
+16s
+9s
+2s
+0s
+29s
+4s
+1s
+6m 42s
+Run tauri-apps/tauri-action@v0
+running npm [ 'run', 'tauri', 'build' ]
+
+> dubstudio-pro-electron@1.2.0 tauri
+> tauri build
+
+        Info Looking up installed tauri packages to check mismatched versions...
+     Running beforeBuildCommand `npm run build`
+
+> dubstudio-pro-electron@1.2.0 build
+> vite build
+
+vite v8.0.8 building client environment for production...
+
+transforming...✓ 2194 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               1.63 kB │ gzip:   0.54 kB
+dist/assets/unrar-De7VYsPt.wasm             207.59 kB │ gzip:  86.13 kB
+dist/assets/pdf.worker.min-CIqJB0yW.mjs   1,271.91 kB
+dist/assets/index-BqydYW61.css              110.60 kB │ gzip:  15.74 kB
+dist/assets/clsx-DnEFlO87.js                  0.36 kB │ gzip:   0.23 kB
+dist/assets/attr-accept-DHVBM_t3.js           0.42 kB │ gzip:   0.29 kB
+dist/assets/zustand-DXc3Zhes.js               0.69 kB │ gzip:   0.42 kB
+dist/assets/prop-types-Odu31RAb.js            0.81 kB │ gzip:   0.51 kB
+dist/assets/rolldown-runtime-Bhmf7a9N.js      1.20 kB │ gzip:   0.66 kB
+dist/assets/react-dropzone-MQiegbjD.js       16.32 kB │ gzip:   5.20 kB
+dist/assets/@tauri-apps-DK24J4mD.js          20.15 kB │ gzip:   4.59 kB
+dist/assets/lucide-react-BpFodz1E.js         22.09 kB │ gzip:   7.20 kB
+dist/assets/tailwind-merge-DNrMqt_G.js       26.01 kB │ gzip:   8.28 kB
+dist/assets/node-unrar-js-BhkHh4PI.js        41.19 kB │ gzip:  13.93 kB
+dist/assets/file-selector-DyzEPMe9.js        44.01 kB │ gzip:  11.22 kB
+dist/assets/jszip-BO8sirtM.js                95.88 kB │ gzip:  28.46 kB
+dist/assets/framer-motion-B5OdBeQZ.js       132.60 kB │ gzip:  43.41 kB
+dist/assets/react-dom-CrGxx1uB.js           181.79 kB │ gzip:  57.19 kB
+dist/assets/pdfjs-dist-CtdicvWZ.js          445.12 kB │ gzip: 133.86 kB
+dist/assets/index-Dqsqr1I1.js               670.45 kB │ gzip: 173.22 kB
+
+✓ built in 970ms
+    Updating crates.io index
+     Locking 655 packages to highest compatible versions
+      Adding cpal v0.15.3 (available: v0.18.2)
+      Adding generic-array v0.14.7 (available: v0.14.9)
+      Adding lopdf v0.34.0 (available: v0.48.0)
+      Adding md5 v0.7.0 (available: v0.8.1)
+      Adding quick-xml v0.37.5 (available: v0.42.0)
+      Adding reqwest v0.12.28 (available: v0.13.5)
+      Adding ringbuf v0.2.8 (available: v0.6.0)
+      Adding rubato v0.15.0 (available: v5.1.1)
+      Adding sha2 v0.10.9 (available: v0.11.3)
+      Adding sqlx v0.7.4 (available: v0.9.1)
+      Adding target-lexicon v0.13.5 (available: v0.13.6)
+      Adding windows v0.58.0 (available: v0.101.0)
+      Adding zip v2.6.1 (available: v9.10.0)
+ Downloading crates ...
+  Downloaded bit-vec v0.10.2
+  Downloaded erased-serde v0.4.12
+  Downloaded potential_utf v0.1.6
+  Downloaded open v5.4.5
+  Downloaded phf_generator v0.14.0
+  Downloaded num-iter v0.1.46
+  Downloaded winapi-util v0.1.11
+  Downloaded windows-core v0.54.0
+  Downloaded version_check v0.9.5
+  Downloaded tinystr v0.8.5
+  Downloaded futures-executor v0.3.34
+  Downloaded zmij v1.0.23
+  Downloaded sync_wrapper v1.0.3
+  Downloaded tray-icon v0.27.0
+  Downloaded zstd v0.13.6
+  Downloaded zune-core v0.5.5
+  Downloaded home v0.5.12
+  Downloaded synstructure v0.14.0
+  Downloaded tauri-build v2.8.1
+  Downloaded toml v1.2.3+spec-1.1.0
+  Downloaded unicode_categories v0.1.1
+  Downloaded zstd-safe v7.4.2
+  Downloaded hyper-util v0.1.22
+  Downloaded num-bigint-dig v0.8.6
+  Downloaded utf8_iter v1.1.0
+  Downloaded weezl v0.1.12
+  Downloaded icu_collections v2.4.0
+  Downloaded stringprep v0.1.5
+  Downloaded tokio-rustls v0.26.6
+  Downloaded futures-task v0.3.34
+  Downloaded tokio-util v0.7.20
+  Downloaded url v2.5.9
+  Downloaded flate2 v1.1.11
+  Downloaded fnv v1.0.7
+  Downloaded tower-service v0.3.3
+  Downloaded ebur128 v0.1.11
+  Downloaded futures-macro v0.3.34
+  Downloaded jobserver v0.1.36
+  Downloaded webview2-com-sys v0.39.1
+  Downloaded syn v3.0.10
+  Downloaded tao v0.38.0
+  Downloaded tauri v2.13.1
+  Downloaded ico v0.6.0
+  Downloaded idna_adapter v1.2.2
+  Downloaded half v2.7.1
+  Downloaded toml_datetime v1.1.3+spec-1.1.0
+  Downloaded libc v0.2.191
+  Downloaded num-complex v0.4.6
+  Downloaded futures-sink v0.3.34
+  Downloaded zstd-sys v2.2.0+zstd.1.6.0
+  Downloaded idna v1.1.0
+  Downloaded window-vibrancy v0.8.1
+  Downloaded tokio v1.54.2
+  Downloaded http-body-util v0.1.5
+  Downloaded image v0.25.10
+  Downloaded tower-http v0.6.11
+  Downloaded toml_writer v1.2.0+spec-1.1.0
+  Downloaded itertools v0.13.0
+  Downloaded web_atoms v0.3.0
+  Downloaded windows-targets v0.48.5
+  Downloaded time-core v0.1.9
+  Downloaded typeid v1.0.3
+  Downloaded ipnet v2.12.3
+  Downloaded tauri-plugin-shell v2.6.0
+  Downloaded webpki-roots v1.0.12
+  Downloaded urlencoding v2.1.3
+  Downloaded syn v1.0.109
+  Downloaded windows v0.58.0
+  Downloaded sqlx-core v0.7.4
+  Downloaded windows v0.54.0
+  Downloaded gif v0.14.2
+  Downloaded darling v0.24.1
+  Downloaded sqlformat v0.2.6
+  Downloaded lopdf v0.34.0
+  Downloaded tauri-runtime v2.13.1
+  Downloaded libsqlite3-sys v0.27.0
+  Downloaded webview2-com-macros v0.8.1
+  Downloaded asio-sys v0.2.6
+  Downloaded vcpkg v0.2.15
+  Downloaded getrandom v0.4.4
+  Downloaded hex v0.4.3
+  Downloaded find-msvc-tools v0.1.18
+  Downloaded zip v2.6.1
+  Downloaded lock_api v0.4.14
+  Downloaded windows-core v0.62.2
+  Downloaded alloc-no-stdlib v3.0.0
+  Downloaded windows v0.62.2
+  Downloaded cfg-if v1.0.5
+  Downloaded byteorder-lite v0.1.0
+  Downloaded base64 v0.22.1
+  Downloaded embed-resource v3.0.12
+  Downloaded displaydoc v0.2.7
+  Downloaded deranged v0.5.9
+  Downloaded cache-padded v1.3.0
+  Downloaded crypto-common v0.2.2
+  Downloaded core_detect v1.0.0
+  Downloaded windows_x86_64_msvc v0.53.1
+  Downloaded dasp_sample v0.11.0
+  Downloaded httparse v1.10.1
+  Downloaded etcetera v0.8.0
+  Downloaded der v0.7.10
+  Downloaded sqlx-macros v0.7.4
+  Downloaded uuid v1.29.3
+  Downloaded webview2-com v0.39.1
+  Downloaded whoami v1.6.1
+  Downloaded litemap v0.8.3
+  Downloaded tauri-plugin-updater v2.14.1
+  Downloaded tauri-runtime-wry v2.14.0
+  Downloaded windows-targets v0.53.5
+  Downloaded typed-path v0.12.4
+  Downloaded zerocopy-derive v0.8.66
+  Downloaded zopfli v0.8.4
+  Downloaded zerovec-derive v0.11.7
+  Downloaded zip v9.10.0
+  Downloaded windows-sys v0.101.0
+  Downloaded tempfile v3.27.0
+  Downloaded getrandom v0.2.17
+  Downloaded tinyvec v1.13.3
+  Downloaded futures-intrusive v0.5.0
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling cfg-if v1.0.5
+   Compiling getrandom v0.4.4
+   Compiling serde v1.0.230
+   Compiling serde_core v1.0.230
+   Compiling autocfg v1.5.2
+   Compiling windows-link v0.2.1
+   Compiling jobserver v0.1.36
+   Compiling find-msvc-tools v0.1.18
+   Compiling icu_properties_data v2.4.0
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling memchr v2.8.4
+   Compiling shlex v2.0.1
+   Compiling icu_normalizer_data v2.4.0
+   Compiling cc v1.15.0
+   Compiling version_check v0.9.5
+   Compiling zmij v1.0.23
+   Compiling synstructure v0.14.0
+   Compiling stable_deref_trait v1.2.1
+   Compiling parking_lot_core v0.9.12
+   Compiling smallvec v1.16.7
+   Compiling fastrand v2.5.0
+   Compiling windows-sys v0.61.2
+   Compiling siphasher v1.0.5
+   Compiling phf_shared v0.14.0
+   Compiling thiserror v2.0.21
+   Compiling phf_generator v0.14.0
+   Compiling serde_derive v1.0.230
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.7
+   Compiling displaydoc v0.2.7
+   Compiling zerofrom v0.1.8
+   Compiling yoke v0.8.4
+   Compiling byteorder v1.5.1
+   Compiling zeroize v1.9.2
+   Compiling windows-future v0.3.2
+   Compiling windows-collections v0.3.2
+   Compiling windows-numerics v0.3.1
+   Compiling futures-macro v0.3.34
+   Compiling zerocopy v0.8.66
+   Compiling slab v0.4.12
+   Compiling futures-task v0.3.34
+   Compiling futures-io v0.3.34
+   Compiling windows v0.62.2
+   Compiling futures-util v0.3.34
+   Compiling tauri v2.13.1
+   Compiling block-buffer v0.10.4
+   Compiling hybrid-array v0.4.16
+   Compiling webview2-com-sys v0.39.1
+   Compiling either v1.19.0
+   Compiling zerocopy-derive v0.8.66
+   Compiling ring v0.17.14
+   Compiling windows_x86_64_msvc v0.52.6
+   Compiling thiserror v1.0.69
+   Compiling raw-window-handle v0.6.2
+   Compiling digest v0.10.7
+   Compiling dpi v0.1.2
+   Compiling cookie v0.18.4
+   Compiling cpufeatures v0.3.2
+   Compiling vcpkg v0.2.15
+   Compiling libsqlite3-sys v0.27.0
+   Compiling block-buffer v0.12.3
+   Compiling crypto-common v0.2.2
+   Compiling miniz_oxide v0.8.9
+   Compiling rustls-pki-types v1.16.0
+   Compiling fdeflate v0.3.7
+   Compiling windows-sys v0.101.0
+   Compiling thiserror-impl v1.0.69
+   Compiling webview2-com-macros v0.8.1
+   Compiling windows-version v0.1.7
+   Compiling getrandom v0.2.17
+   Compiling tracing-core v0.1.37
+   Compiling untrusted v0.9.0
+   Compiling const-oid v0.10.3
+   Compiling paste v1.0.15
+   Compiling tracing v0.1.45
+   Compiling digest v0.11.3
+   Compiling png v0.18.1
+   Compiling windows-targets v0.52.6
+   Compiling futures-channel v0.3.34
+   Compiling http-body v1.1.0
+   Compiling crossbeam-channel v0.5.17
+   Compiling clang-sys v1.9.1
+   Compiling vswhom-sys v0.1.3
+   Compiling getrandom v0.3.4
+   Compiling wry v0.58.2
+   Compiling prettyplease v0.2.37
+   Compiling rustls v0.23.49
+   Compiling httparse v1.10.1
+   Compiling tauri-runtime v2.13.1
+   Compiling sha2 v0.11.3
+   Compiling ico v0.6.0
+   Compiling rustls-webpki v0.103.17
+   Compiling sync_wrapper v1.0.3
+   Compiling muda v0.22.3
+   Compiling cpufeatures v0.2.17
+   Compiling try-lock v0.2.5
+   Compiling tauri-runtime-wry v2.14.0
+   Compiling option-ext v0.2.0
+   Compiling allocator-api2 v0.2.22
+   Compiling tower-service v0.3.3
+   Compiling unicode-segmentation v1.14.0
+   Compiling webview2-com v0.39.1
+   Compiling tao v0.38.0
+   Compiling hashbrown v0.14.5
+   Compiling dirs-sys v0.5.0
+   Compiling want v0.3.2
+   Compiling tauri-codegen v2.8.1
+   Compiling encoding_rs v0.8.44
+   Compiling keyboard-types v0.8.3
+   Compiling windows-result v0.101.0
+   Compiling windows-strings v0.101.0
+   Compiling zstd-sys v2.2.0+zstd.1.6.0
+   Compiling serialize-to-javascript-impl v0.1.2
+   Compiling libloading v0.8.9
+   Compiling crc-catalog v2.5.0
+   Compiling compression-core v0.4.34
+   Compiling atomic-waker v1.1.2
+   Compiling bindgen v0.72.1
+   Compiling crossbeam-epoch v0.9.21
+   Compiling unicode_categories v0.1.1
+   Compiling sqlformat v0.2.6
+   Compiling crc v3.4.0
+   Compiling hyper v1.13.1
+   Compiling compression-codecs v0.4.49
+   Compiling sha2 v0.10.9
+   Compiling serialize-to-javascript v0.1.2
+   Compiling windows-registry v0.101.0
+   Compiling tauri-macros v2.8.1
+   Compiling crossbeam-queue v0.3.14
+   Compiling atoi v2.0.0
+   Compiling tokio-stream v0.1.19
+   Compiling vswhom v0.1.0
+   Compiling dirs v7.0.0
+   Compiling hashlink v0.8.4
+   Compiling window-vibrancy v0.8.1
+   Compiling futures-intrusive v0.5.0
+   Compiling itertools v0.13.0
+   Compiling tauri-plugin-fs v2.8.0
+   Compiling cexpr v0.6.0
+   Compiling num-integer v0.1.47
+   Compiling rustc_version v0.4.1
+   Compiling winreg v0.56.0
+   Compiling spin v0.9.9
+   Compiling serde_repr v0.1.21
+   Compiling http-range v0.1.7
+   Compiling shlex v1.3.0
+   Compiling mime v0.3.18
+   Compiling event-listener v2.5.3
+   Compiling multiversion_no_op v1.0.0
+   Compiling windows_x86_64_msvc v0.53.1
+   Compiling ipnet v2.12.3
+   Compiling syn v1.0.109
+   Compiling tower-layer v0.3.3
+   Compiling hex v0.4.3
+   Compiling weezl v0.1.12
+   Compiling crossbeam-deque v0.8.8
+   Compiling core_detect v1.0.0
+   Compiling simdutf8 v0.1.5
+   Compiling sqlx-core v0.7.4
+   Compiling hyper-util v0.1.22
+   Compiling tower v0.5.3
+   Compiling flume v0.11.1
+   Compiling embed-resource v3.0.12
+   Compiling async-compression v0.4.54
+   Compiling tokio-rustls v0.26.6
+   Compiling futures-executor v0.3.34
+   Compiling http-body-util v0.1.5
+   Compiling webpki-roots v1.0.12
+   Compiling constant_time_eq v0.6.2
+   Compiling parse_cfg v4.1.1
+   Compiling tokio-util v0.7.20
+   Compiling bzip2-sys v0.1.13+1.0.8
+   Compiling lzma-sys v0.1.20
+   Compiling urlencoding v2.1.3
+   Compiling zstd-safe v7.4.2
+   Compiling bumpalo v3.20.4
+   Compiling zune-core v0.5.5
+   Compiling rayon-core v1.13.0
+   Compiling strength_reduce v0.2.4
+   Compiling transpose v0.2.3
+   Compiling zune-jpeg v0.5.17
+   Compiling asio-sys v0.2.6
+  LIB=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8.1\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+  LIBPATH=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\lib\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+  llvmArm64=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\Llvm\ARM64\bin
+  llvmX64=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\Llvm\x64\bin
+  LOCALAPPDATA=C:\Users\runneradmin\AppData\Local
+  LOGONSERVER=\\runnervm8z2it
+  M2=C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin
+  M2_REPO=C:\ProgramData\m2
+  MACOSX_DEPLOYMENT_TARGET=10.13
+  MAVEN_OPTS=-Xms256m
+  NETFXSDKDir=C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8.1\
+  NODE=C:\hostedtoolcache\windows\node\20.20.2\x64\node.exe
+  NODE_EXE=C:\hostedtoolcache\windows\node\20.20.2\x64\\node.exe
+  NPM_CLI_JS=C:\hostedtoolcache\windows\node\20.20.2\x64\\node_modules\npm\bin\npm-cli.js
+  npm_command=run-script
+  npm_config_cache=C:\npm\cache
+  npm_config_globalconfig=C:\npm\prefix\etc\npmrc
+  npm_config_global_prefix=C:\npm\prefix
+  npm_config_init_module=C:\Users\runneradmin\.npm-init.js
+  npm_config_local_prefix=D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio
+  npm_config_node_gyp=C:\hostedtoolcache\windows\node\20.20.2\x64\node_modules\npm\node_modules\node-gyp\bin\node-gyp.js
+  npm_config_noproxy=
+  npm_config_npm_version=10.8.2
+  npm_config_prefix=C:\npm\prefix
+  npm_config_userconfig=C:\Users\runneradmin\.npmrc
+  npm_config_user_agent=npm/10.8.2 node/v20.20.2 win32 x64 workspaces/false ci/github-actions
+  npm_execpath=C:\hostedtoolcache\windows\node\20.20.2\x64\node_modules\npm\bin\npm-cli.js
+  npm_lifecycle_event=tauri
+  npm_lifecycle_script=tauri
+  npm_node_execpath=C:\hostedtoolcache\windows\node\20.20.2\x64\node.exe
+  npm_package_json=D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\package.json
+  npm_package_name=dubstudio-pro-electron
+  npm_package_version=1.2.0
+  NPM_PREFIX_JS=C:\hostedtoolcache\windows\node\20.20.2\x64\\node_modules\npm\bin\npm-prefix.js
+  NPM_PREFIX_NPM_CLI_JS=C:\npm\prefix\node_modules\npm\bin\npm-cli.js
+  NUMBER_OF_PROCESSORS=4
+  NUM_JOBS=4
+  OPT_LEVEL=3
+  OS=Windows_NT
+  OUT_DIR=D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\src-tauri\target\release\build\asio-sys/a6c53b1371e53271\out
+  Path=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\18\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8.1 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\Tools\;D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\src-tauri\target\release;C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\node_modules\.bin;D:\a\ASIO-AnimeDubStudio\node_modules\.bin;D:\a\node_modules\.bin;D:\node_modules\.bin;C:\hostedtoolcache\windows\node\20.20.2\x64\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;C:\hostedtoolcache\windows\node\20.20.2\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\vcpkg;C:\tools\zstd;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\17.0.21-100000002\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\WSL\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\vcpkg
+  PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+  PGBIN=C:\Program Files\PostgreSQL\17\bin
+  PGDATA=C:\PostgreSQL\17\data
+  PGPASSWORD=root
+  PGROOT=C:\Program Files\PostgreSQL\17
+  PGUSER=postgres
+  PHPROOT=c:\tools\php
+  PIPX_BIN_DIR=C:\Program Files (x86)\pipx_bin
+  PIPX_HOME=C:\Program Files (x86)\pipx
+  Platform=x64
+  POWERSHELL_DISTRIBUTION_CHANNEL=GitHub-Actions-win25-vs2026
+  POWERSHELL_UPDATECHECK=Off
+  PROCESSOR_ARCHITECTURE=AMD64
+  PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 1 Stepping 1, AuthenticAMD
+  PROCESSOR_LEVEL=25
+  PROCESSOR_REVISION=0101
+  PROFILE=release
+  ProgramData=C:\ProgramData
+  ProgramFiles=C:\Program Files
+  ProgramFiles(x86)=C:\Program Files (x86)
+  ProgramW6432=C:\Program Files
+  PROMPT=$P$G
+  PSModuleAnalysisCachePath=C:\PSModuleAnalysisCachePath\ModuleAnalysisCache
+  PSModulePath=C:\\Modules\az_15.6.1;C:\Users\packer\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files\Microsoft SQL Server\130\Tools\PowerShell\Modules\
+  PUBLIC=C:\Users\Public
+  RTOOLS45_HOME=C:\rtools45
+  RUNNER_ARCH=X64
+  RUNNER_ENVIRONMENT=github-hosted
+  RUNNER_NAME=GitHub Actions 1000003587
+  RUNNER_OS=Windows
+  RUNNER_TEMP=D:\a\_temp
+  RUNNER_TOOL_CACHE=C:\hostedtoolcache\windows
+  RUNNER_TRACKING_ID=github_972e066e-b7ba-4286-87fd-551e564ed073
+  RUNNER_WORKSPACE=D:\a\ASIO-AnimeDubStudio
+  RUSTC=C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin\rustc.exe
+  RUSTDOC=C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin\rustdoc.exe
+  RUSTUP_HOME=C:\Users\runneradmin\.rustup
+  RUSTUP_TOOLCHAIN=stable-x86_64-pc-windows-msvc
+  RUSTUP_TOOLCHAIN_SOURCE=default
+  RUST_RECURSION_COUNT=1
+  SBT_HOME=C:\Program Files (x86)\sbt\
+  SELENIUM_JAR_PATH=C:\selenium\selenium-server.jar
+  STATIC_VCRUNTIME=true
+  SystemDrive=C:
+  SystemRoot=C:\Windows
+  TARGET=x86_64-pc-windows-msvc
+  TAURI_CLI_VERBOSITY=0
+  TEMP=C:\Users\RUNNER~1\AppData\Local\Temp
+  TMP=C:\Users\RUNNER~1\AppData\Local\Temp
+  UCRTVersion=10.0.26100.0
+  UniversalCRTSdkDir=C:\Program Files (x86)\Windows Kits\10\
+  USERDOMAIN=runnervm8z2it
+  USERDOMAIN_ROAMINGPROFILE=runnervm8z2it
+  USERNAME=runneradmin
+  USERPROFILE=C:\Users\runneradmin
+  use_x64_llvm=true
+  VCIDEInstallDir=C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\VC\
+  VCINSTALLDIR=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\
+  VCPKG_INSTALLATION_ROOT=C:\vcpkg
+  VCPKG_ROOT=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\vcpkg
+  VCToolsInstallDir=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\
+  VCToolsRedistDir=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Redist\MSVC\14.52.37025\
+  VCToolsVersion=14.52.37025
+  VisualStudioVersion=18.0
+  VITE_GITHUB_REPO=svatowl-tech/ASIO-AnimeDubStudio
+  VS180COMNTOOLS=C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\Tools\
+  VSCMD_ARG_app_plat=Desktop
+  VSCMD_ARG_HOST_ARCH=x64
+  VSCMD_ARG_TGT_ARCH=x64
+  VSCMD_VER=18.13.0
+  VSINSTALLDIR=C:\Program Files\Microsoft Visual Studio\18\Enterprise\
+  VSSDK150INSTALL=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VSSDK
+  VSSDKINSTALL=C:\Program Files\Microsoft Visual Studio\18\Enterprise\VSSDK
+  windir=C:\Windows
+  WindowsLibPath=C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+  WindowsSdkBinPath=C:\Program Files (x86)\Windows Kits\10\bin\
+  WindowsSdkDir=C:\Program Files (x86)\Windows Kits\10\
+  WindowsSDKLibVersion=10.0.26100.0\
+  WindowsSdkVerBinPath=C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+  WindowsSDKVersion=10.0.26100.0\
+  WindowsSDK_ExecutablePath_x64=C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8.1 Tools\x64\
+  WindowsSDK_ExecutablePath_x86=C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8.1 Tools\
+  WIX=C:\Program Files (x86)\WiX Toolset v3.14\
+  __DOTNET_ADD_64BIT=1
+  __DOTNET_PREFERRED_BITNESS=64
+  __VSCMD_PREINIT_PATH=D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\src-tauri\target\release;C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\node_modules\.bin;D:\a\ASIO-AnimeDubStudio\node_modules\.bin;D:\a\node_modules\.bin;D:\node_modules\.bin;C:\hostedtoolcache\windows\node\20.20.2\x64\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;C:\hostedtoolcache\windows\node\20.20.2\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\vcpkg;C:\tools\zstd;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\17.0.21-100000002\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\WSL\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin
+  cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+  CC_FORCE_DISABLE = None
+  cargo:rerun-if-env-changed=CC_PREFER_CLANG_CL_OVER_MSVC
+  CC_PREFER_CLANG_CL_OVER_MSVC = None
+  cargo:rerun-if-env-changed=VCINSTALLDIR
+  VCINSTALLDIR = Some(C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\)
+  cargo:rerun-if-env-changed=VSCMD_ARG_TGT_ARCH
+  VSCMD_ARG_TGT_ARCH = Some(x64)
+  PATH = Some(C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\18\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8.1 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\18\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\Tools\;D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\src-tauri\target\release;C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;D:\a\ASIO-AnimeDubStudio\ASIO-AnimeDubStudio\node_modules\.bin;D:\a\ASIO-AnimeDubStudio\node_modules\.bin;D:\a\node_modules\.bin;D:\node_modules\.bin;C:\hostedtoolcache\windows\node\20.20.2\x64\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;C:\hostedtoolcache\windows\node\20.20.2\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\vcpkg;C:\tools\zstd;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\17.0.21-100000002\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\WSL\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Users\runneradmin\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\vcpkg)
+  cargo:rerun-if-env-changed=CXX_x86_64-pc-windows-msvc
+  CXX_x86_64-pc-windows-msvc = None
+  cargo:rerun-if-env-changed=CXX_x86_64_pc_windows_msvc
+  CXX_x86_64_pc_windows_msvc = None
+  cargo:rerun-if-env-changed=HOST_CXX
+  HOST_CXX = None
+  cargo:rerun-if-env-changed=CXX
+  CXX = None
+  cargo:rerun-if-env-changed=INCLUDE
+  cargo:rerun-if-env-changed=EXTERNAL_INCLUDE
+  cargo:rerun-if-env-changed=CL
+  cargo:rerun-if-env-changed=_CL_
+  cargo:rerun-if-env-changed=LIBPATH
+  cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+  CRATE_CC_NO_DEFAULTS = None
+  cargo:rerun-if-env-changed=CPPFLAGS
+  CPPFLAGS = None
+  cargo:rerun-if-env-changed=HOST_CPPFLAGS
+  HOST_CPPFLAGS = None
+  cargo:rerun-if-env-changed=CPPFLAGS_x86_64_pc_windows_msvc
+  CPPFLAGS_x86_64_pc_windows_msvc = None
+  cargo:rerun-if-env-changed=CPPFLAGS_x86_64-pc-windows-msvc
+  CPPFLAGS_x86_64-pc-windows-msvc = None
+  cargo:rerun-if-env-changed=CXXFLAGS
+  CXXFLAGS = None
+  cargo:rerun-if-env-changed=HOST_CXXFLAGS
+  HOST_CXXFLAGS = None
+  cargo:rerun-if-env-changed=CXXFLAGS_x86_64_pc_windows_msvc
+  CXXFLAGS_x86_64_pc_windows_msvc = None
+  cargo:rerun-if-env-changed=CXXFLAGS_x86_64-pc-windows-msvc
+  CXXFLAGS_x86_64-pc-windows-msvc = None
+  cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+  asioconvertsamples.cpp
+  helpers.cpp
+  asiodrivers.cpp
+  C:\Users\RUNNER~1\AppData\Local\Temp\asio_sdk/host\asiodrivers.h(45): fatal error C1083: Cannot open include file: 'host/pc/asiolist.h': No such file or directory
+  C:\Users\runneradmin\AppData\Local\Temp\asio_sdk\host\asiodrivers.h(45): fatal error C1083: Cannot open include file: 'host/pc/asiolist.h': No such file or directory
+  cargo:warning=ToolExecError: command did not execute successfully (status code exit code: 2): "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\cl.exe" "-nologo" "-MD" "-O2" "-Brepro" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/common" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host/pc" "-I" "asio-link/helpers.hpp" "-W4" "-FoD:\\a\\ASIO-AnimeDubStudio\\ASIO-AnimeDubStudio\\src-tauri\\target\\release\\build\\asio-sys/a6c53b1371e53271\\out\\e2cce5ea7de6c610-helpers.o" "-c" "asio-link/helpers.cpp"
+  cargo:warning=ToolExecError: command did not execute successfully (status code exit code: 2): "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\cl.exe" "-nologo" "-MD" "-O2" "-Brepro" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/common" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host/pc" "-I" "asio-link/helpers.hpp" "-W4" "-FoD:\\a\\ASIO-AnimeDubStudio\\ASIO-AnimeDubStudio\\src-tauri\\target\\release\\build\\asio-sys/a6c53b1371e53271\\out\\22fe6e65c2710f9d-asiodrivers.o" "-c" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk\\host\\asiodrivers.cpp"
+  asiolist.cpp
+  asio.cpp
+  combase.cpp
+  C:\Users\RUNNER~1\AppData\Local\Temp\asio_sdk\common\asio.cpp(38): fatal error C1083: Cannot open include file: 'host/asiodrivers.h': No such file or directory
+  cargo:warning=ToolExecError: command did not execute successfully (status code exit code: 2): "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\cl.exe" "-nologo" "-MD" "-O2" "-Brepro" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/common" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host/pc" "-I" "asio-link/helpers.hpp" "-W4" "-FoD:\\a\\ASIO-AnimeDubStudio\\ASIO-AnimeDubStudio\\src-tauri\\target\\release\\build\\asio-sys/a6c53b1371e53271\\out\\8407543d365e9e86-asio.o" "-c" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk\\common\\asio.cpp"
+  debugmessage.cpp
+  dllentry.cpp
+  C:\Users\RUNNER~1\AppData\Local\Temp\asio_sdk\host/pc\asiolist.cpp(49): fatal error C1083: Cannot open include file: 'common/iasiodrv.h': No such file or directory
+  cargo:warning=ToolExecError: command did not execute successfully (status code exit code: 2): "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\cl.exe" "-nologo" "-MD" "-O2" "-Brepro" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/common" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host/pc" "-I" "asio-link/helpers.hpp" "-W4" "-FoD:\\a\\ASIO-AnimeDubStudio\\ASIO-AnimeDubStudio\\src-tauri\\target\\release\\build\\asio-sys/a6c53b1371e53271\\out\\cb08249212d3fb76-asiolist.o" "-c" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk\\host/pc\\asiolist.cpp"
+  register.cpp
+
+  --- stderr
+
+
+  error occurred in cc-rs: command did not execute successfully (status code exit code: 2): "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\cl.exe" "-nologo" "-MD" "-O2" "-Brepro" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/common" "-I" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk/host/pc" "-I" "asio-link/helpers.hpp" "-W4" "-FoD:\\a\\ASIO-AnimeDubStudio\\ASIO-AnimeDubStudio\\src-tauri\\target\\release\\build\\asio-sys/a6c53b1371e53271\\out\\cb08249212d3fb76-asiolist.o" "-c" "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\asio_sdk\\host/pc\\asiolist.cpp"
+
+
+warning: build failed, waiting for other jobs to finish...
+failed to build app: failed to build app
+       Error failed to build app: failed to build app
+Error: Command "npm ["run","tauri","build"]" failed with exit code 1
